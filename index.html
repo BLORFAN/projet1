@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Mix Énergétique - ORT STRASBOURG</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .school-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin: 20px 0;
+            font-size: 2.2em;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin: 25px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+        
+        h3 {
+            color: #16a085;
+            margin: 20px 0 10px 0;
+        }
+        
+        .main-question {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .requirements-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .requirements-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .requirements-section.sin {
+            border-left-color: #e74c3c;
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .constraints {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .task-distribution {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .task-section {
+            padding: 20px;
+            border-radius: 8px;
+            color: white;
+        }
+        
+        .ee-tasks {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+        
+        .sin-tasks {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        .schedule {
+            margin: 25px 0;
+        }
+        
+        .session {
+            background: white;
+            border-left: 4px solid #9b59b6;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .evaluation {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .skill {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .requirements-grid, .task-distribution {
+                grid-template-columns: 1fr;
+            }
+            
+            .skills-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="school-header">
+                <h2>ORT STRASBOURG | Projet Thème 1 | ST12D</h2>
+                <div>
+                    <p><strong>NOM :</strong> ________________</p>
+                    <p><strong>Prénom :</strong> ________________</p>
+                    <p><strong>Date :</strong> ________________</p>
+                </div>
+            </div>
+            <h1>Projet fil rouge – Station de mix énergétique autonome</h1>
+        </header>
+
+        <section class="main-question">
+            Comment concevoir une station énergétique hybride capable de gérer l'intermittence des énergies renouvelables (solaire, éolienne) grâce à un stockage hydraulique et une gestion intelligente des flux d'énergie ?
+        </section>
+
+        <section>
+            <h2>Cahier des charges détaillé</h2>
+            
+            <h3>Contexte :</h3>
+            <p>De nombreuses zones isolées ou sites déconnectés du réseau électrique ont besoin de solutions autonomes pour produire et gérer leur énergie. La station de mix énergétique vise à combiner deux sources renouvelables intermittentes (panneau solaire 12 V et mini-éolienne 12 V) et un stockage hydraulique permettant de lisser la production et d'assurer une alimentation continue.</p>
+            
+            <h3>Objectifs :</h3>
+            <ul>
+                <li>Produire de l'électricité à partir d'un panneau photovoltaïque 12 V et d'une mini-éolienne 12 V</li>
+                <li>Stocker l'énergie excédentaire en pompant de l'eau vers un réservoir supérieur</li>
+                <li>Restituer l'énergie stockée via une turbine hydraulique 12 V</li>
+                <li>Assurer une gestion intelligente des flux d'énergie (utilisation directe / stockage / restitution)</li>
+                <li>Suivre et analyser les performances du système (rendement global, coefficient de performance Cp)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Exigences techniques</h2>
+            
+            <div class="requirements-grid">
+                <div class="requirements-section">
+                    <h3>Partie EE :</h3>
+                    <ul>
+                        <li>Dimensionner les charges électriques adaptées aux sources (12 V, puissance de quelques W)</li>
+                        <li>Caractériser les panneaux PV et la mini-éolienne (tension, courant, puissance)</li>
+                        <li>Déterminer les rendements de conversion et la puissance disponible</li>
+                        <li>Intégrer une pompe 12 V et une turbine 12 V dans un circuit hydraulique fermé avec réservoirs</li>
+                        <li>Proposer une architecture énergétique claire (schémas électriques et hydrauliques)</li>
+                    </ul>
+                </div>
+                
+                <div class="requirements-section sin">
+                    <h3>Partie SIN :</h3>
+                    <ul>
+                        <li>Mesurer la tension et le courant de chaque source (capteurs ACS712 et voltage sensor)</li>
+                        <li>Déterminer la puissance instantanée de chaque source et la puissance restituée</li>
+                        <li>Mesurer le niveau d'eau dans le réservoir supérieur (capteur ultrason ou équivalent)</li>
+                        <li>Programmer un Arduino pour :
+                            <ul>
+                                <li>Gérer la commande de la pompe selon l'énergie disponible</li>
+                                <li>Superviser les flux d'énergie (priorité à la consommation directe, stockage en surplus)</li>
+                                <li>Restituer l'énergie en fonction des besoins</li>
+                            </ul>
+                        </li>
+                        <li>Afficher et enregistrer les données (moniteur série ou écran LCD)</li>
+                        <li>Fournir un schéma électronique complet sous Fritzing ou Tinkercad</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="constraints">
+            <h3>Contraintes :</h3>
+            <ul>
+                <li>Tension de fonctionnement : 12 V DC</li>
+                <li>Composants disponibles en laboratoire STI2D</li>
+                <li>Performances réalistes et mesurables (rendements limités, pertes électriques et hydrauliques prises en compte)</li>
+                <li>Budget réduit, matériaux simples et reproductibles</li>
+                <li>Utilisation d'outils de simulation et modélisation (Schemaplic, Fritzing, Tinkercad)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Modélisation SYSML</h2>
+            <p>Les élèves devront réaliser les diagrammes SYSML suivants :</p>
+            <ul>
+                <li><strong>Diagramme de contexte :</strong> système et acteurs (Soleil, Vent, Utilisateur, Réservoir, Réseau)</li>
+                <li><strong>Cas d'utilisation :</strong> produire, stocker, restituer, mesurer, gérer</li>
+                <li><strong>Diagramme d'exigences :</strong> alimentation 12 V, mesure des grandeurs, commande pompe, restitution hydraulique</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Répartition des tâches EE / SIN</h2>
+            
+            <div class="task-distribution">
+                <div class="task-section ee-tasks">
+                    <h3>EE :</h3>
+                    <ul>
+                        <li>Caractériser panneaux et éolienne</li>
+                        <li>Dimensionner charges et stockage hydraulique</li>
+                        <li>Schémas énergétiques et rendements</li>
+                    </ul>
+                </div>
+                
+                <div class="task-section sin-tasks">
+                    <h3>SIN :</h3>
+                    <ul>
+                        <li>Acquisition et traitement (U, I, niveau eau)</li>
+                        <li>Programmation Arduino</li>
+                        <li>Simulation (Fritzing, Tinkercad)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="schedule">
+            <h2>Planning des séances</h2>
+            
+            <div class="session">
+                <h3>Séance 1</h3>
+                <p>Présentation du cahier des charges, SYSML initial, répartition des tâches</p>
+            </div>
+            
+            <div class="session">
+                <h3>Séance 2</h3>
+                <p>Conception préliminaire : caractérisation PV/éolien, modélisation capteurs</p>
+            </div>
+            
+            <div class="session">
+                <h3>Séance 3</h3>
+                <p>Conception détaillée : schéma global, code acquisition</p>
+            </div>
+            
+            <div class="session">
+                <h3>Séance 4</h3>
+                <p>Prototypage : montage partiel, tests unitaires</p>
+            </div>
+            
+            <div class="session">
+                <h3>Séance 5</h3>
+                <p>Intégration système : production, mesure, gestion</p>
+            </div>
+            
+            <div class="session">
+                <h3>Séance 6</h3>
+                <p>Validation et communication : tests finaux, restitution</p>
+            </div>
+        </section>
+
+        <section class="evaluation">
+            <h2>Modalités d'évaluation</h2>
+            <p><strong>Compétences évaluées (STI2D) :</strong></p>
+            
+            <div class="skills-list">
+                <div class="skill">Analyser</div>
+                <div class="skill">Modéliser</div>
+                <div class="skill">Expérimenter</div>
+                <div class="skill">Réaliser</div>
+                <div class="skill">Communiquer</div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
